@@ -6,7 +6,7 @@ public class LibraryDbContextFactory : IDesignTimeDbContextFactory<LibraryDbCont
 {
     public LibraryDbContext CreateDbContext(string[] args)
     {
-        string _conn = "Host=localhost;Port=5432;Database=library_manager;Username=postgres;Password=DemetraFormazione_18";
+        string _conn = "Host=localhost;Port=5432;Database=library_manager;Username=postgres;Password=";
 
         var optionBuilder = new DbContextOptionsBuilder<LibraryDbContext>();
         optionBuilder.UseNpgsql(_conn);
